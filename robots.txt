@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sayeemgg.github.io/sahim.io/sitemap.xml
